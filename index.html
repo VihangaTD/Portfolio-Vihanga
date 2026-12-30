@@ -1,307 +1,74 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link
-      rel="stylesheet"
-      href="https://unicons.iconscout.com/release/v4.2.0/css/line.css"
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vihanga Tharuka | Associate Software Engineer in Sri Lanka</title>
+    <meta
+      name="description"
+      content="Vihanga Tharuka Dharmawardhana is an Associate Software Engineer in Sri Lanka building cutting-optimization engines, Windows desktop software and full-stack web applications with Rust, Java, React and TypeScript."
     />
-    <link rel="stylesheet" href="styles.css" />
+    <meta name="theme-color" content="#0b0b0e" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="canonical" href="https://vihangatharuka.netlify.app/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
-    <!-- Favicon -->
-    <!-- <link rel="shortcut icon" href="assets/Favicon.png" type="image/x-icon" /> -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Vihanga Tharuka" />
+    <meta property="og:url" content="https://vihangatharuka.netlify.app/" />
+    <meta property="og:title" content="Vihanga Tharuka | Associate Software Engineer" />
+    <meta
+      property="og:description"
+      content="Reliable software, intelligent optimization systems and intuitive digital experiences. Selected work, experience and CV."
+    />
+    <meta property="og:image" content="https://vihangatharuka.netlify.app/og.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Vihanga Tharuka in front of the word ENGINEER in crimson type" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Vihanga Tharuka | Associate Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="Reliable software, intelligent optimization systems and intuitive digital experiences."
+    />
+    <meta name="twitter:image" content="https://vihangatharuka.netlify.app/og.jpg" />
 
-    <title>Vihanga Tharuka</title>
+    <link rel="preload" href="/src/assets/fonts/league-gothic-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/src/assets/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Vihanga Tharuka Dharmawardhana",
+        "alternateName": "Vihanga Tharuka",
+        "url": "https://vihangatharuka.netlify.app/",
+        "image": "https://vihangatharuka.netlify.app/og.jpg",
+        "jobTitle": "Associate Software Engineer",
+        "worksFor": { "@type": "Organization", "name": "Spil Labs" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Moratuwa" },
+        "address": { "@type": "PostalAddress", "addressCountry": "LK" },
+        "email": "mailto:vihangatd99@gmail.com",
+        "sameAs": ["https://github.com/VihangaTD", "https://www.linkedin.com/in/vihanga-tharuka/"]
+      }
+    </script>
   </head>
   <body>
-    <div class="container">
-      <!-- Header -->
-      <nav id="header">
-        <div class="nav-logo">
-          <p class="nav-name">Vihanga</p>
-          <span>.</span>
-        </div>
-        <div class="nav-menu" id="myNavMenu">
-          <ul class="nav_menu_list">
-            <li class="nav_list">
-              <a href="#home" class="nav-link">Home</a>
-              <div class="circle"></div>
-            </li>
-            <li class="nav_list">
-              <a href="#about" class="nav-link">About Me</a>
-              <div class="circle"></div>
-            </li>
-            <li class="nav_list">
-              <a href="#projects" class="nav-link">Projects</a>
-              <div class="cicle"></div>
-            </li>
-            <li class="nav_list">
-              <a href="#contact" class="nav-link">Contact</a>
-              <div class="circle"></div>
-            </li>
-          </ul>
-        </div>
-        <div class="nav-button">
-          <a href="/public/CV.pdf" download>
-            <button class="btn">
-              Download CV <i class="uil uil-file-alt"></i>
-            </button>
-          </a>
-        </div>
-        <div class="nav-menu-btn">
-          <i class="uil uil-bars" onclick="myMenuFunction()"></i>
-        </div>
-      </nav>
-
-      <!-- Main -->
-      <main class="wrapper">
-        <!-- Hero section -->
-        <section class="featured-box" id="home">
-          <div class="featured-text">
-            <div class="featured-text-card">
-              <span>Vihanga Tharuka</span>
-            </div>
-            <div class="featured-name">
-              <p>I'm <span class="typedText">Full Stack Developer</span></p>
-            </div>
-            <div class="featured-text-info">
-              <p>
-                Hello! I am a Bachelor of Science in Engineering (Honours)
-                graduate from the University of Moratuwa, Sri Lanka. I have a
-                strong interest in Software Engineering and Web Development,
-                with a focus on building efficient, scalable, and user-friendly
-                solutions.
-              </p>
-            </div>
-            <div class="featured-text-btn">
-              <button onclick="window.location.href='#contact'" class="btn blue-btn">Contact me</button>
-              <button onclick="window.location.href='#projects'" class="btn">View Projects</button>
-            </div>
-            <div class="social-icons">
-              <div class="icon"><a href=""><i class="uil uil-instagram"></i></a></div>
-              <div class="icon"><a href="https://www.linkedin.com/in/vihanga-tharuka/"><i class="uil uil-linkedin-alt"></i></a></div>
-              <div class="icon"><a href=""><i class="uil uil-twitter-alt"></i></a></div>
-              <div class="icon"><a href="https://github.com/VihangaTD"><i class="uil uil-github-alt"></i></a></div>
-            </div>
-          </div>
-          <div class="featured-image">
-            <div class="image">
-              <img src="assets/dp.jpg" alt="avatar" />
-            </div>
-          </div>
-          <div class="scroll-btn-box">
-            <a href="#about" class="scroll-btn">
-              <i class="uil uil-angle-double-down"></i>
-            </a>
-          </div>
-        </section>
-
-        <!-- About section -->
-        <section class="section" id="about">
-          <div class="top-header">
-            <h1>About Me</h1>
-          </div>
-          <div class="row">
-            <div class="col">
-              <div class="about-info">
-                <h3>My Introduction</h3>
-                <p>
-                  I am well-versed in HTML, CSS, and JavaScript, as well as modern frameworks and libraries, which allows me to implement interactive features. I also work with backend technologies and databases, giving me the ability to develop complete and scalable web applications.
-                </p>
-                <div class="about-btn">
-                  <a href="/public/CV.pdf" download>
-                    <button class="btn">
-                      Download CV <i class="uil uil-file-alt"></i>
-                    </button>
-                  </a>
-                </div>
-              </div>
-            </div>
-            <div class="col">
-              <div class="skills-box">
-                <div class="skills-header">
-                  <h3>Frontend</h3>
-                </div>
-                <div class="skills-list">
-                  <span>HTML</span>
-                  <span>CSS</span>
-                  <span>Bootstrap</span>
-                  <span>Tailwind</span>
-                  <span>Sass</span>
-                  <span>Javascript</span>
-                  <span>React</span>
-                  <span>NextJs</span>
-                  <span>Angular</span>
-                </div>
-              </div>
-              <div class="skills-box">
-                <div class="skills-header">
-                  <h3>Backend</h3>
-                </div>
-                <div class="skills-list">
-                  <span>JAVA</span>
-                  <span>Python</span>
-                  <span>SpringBoot</span>
-                </div>
-              </div>
-              <div class="skills-box">
-                <div class="skills-header">
-                  <h3>Database</h3>
-                </div>
-                <div class="skills-list">
-                  <span>MySQL</span>
-                  <span>MongoDB</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- Projects section -->
-        <section class="section" id="projects">
-          <div class="top-header">
-            <h1>Projects</h1>
-          </div>
-          <div class="projects-container">
-            <div class="project-box">
-              <img src="assets/1 (1).jpg" alt="" />
-              <div class="project-layer">
-                <h4>Badget Analytics System</h4>
-                <p>
-                  Money Management web app
-                </p>
-                <a href="https://github.com/VihangaTD?tab=repositories"><i class="uil uil-external-link-alt"></i></a>
-              </div>
-            </div>
-            <div class="project-box">
-              <img src="assets/2.jpg" alt="" />
-              <div class="project-layer">
-                <h4>Employee Management System</h4>
-                <p>
-                  Microservices-based Employee Management System built with Spring Boot.
-                </p>
-                <a href="https://github.com/VihangaTD/employee-management-microservices"><i class="uil uil-external-link-alt"></i></a>
-              </div>
-            </div>
-            <div class="project-box">
-              <img src="assets/3.jpg" alt="" />
-              <div class="project-layer">
-                <h4>POS System</h4>
-                <p>
-                  Point of Sale (POS) system implemented in Java using layered architecture
-                </p>
-                <a href="https://github.com/VihangaTD/Java-POS-Layered-Architecture"><i class="uil uil-external-link-alt"></i></a>
-              </div>
-            </div>
-            <div class="project-box">
-              <img src="assets/4.jpg" alt="" />
-              <div class="project-layer">
-                <h4>BlogsHive</h4>
-                <p>
-                  Blog post website - frontend
-                </p>
-                <a href="https://blogs-hive.netlify.app/"><i class="uil uil-external-link-alt"></i></a>
-              </div>
-            </div>
-            <div class="project-box">
-              <img src="assets/5.jpg" alt="" />
-              <div class="project-layer">
-                <h4>Portfolio</h4>
-                <p>
-                  Personal Portfolio
-                </p>
-                <a href="#"><i class="uil uil-external-link-alt"></i></a>
-              </div>
-            </div>
-            <div class="project-box">
-              <img src="assets/6.jpg" alt="" />
-              <div class="project-layer">
-                <h4>Web Design</h4>
-                <p>
-                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                  Voluptas, rerum!
-                </p>
-                <a href="#"><i class="uil uil-external-link-alt"></i></a>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- Contact section -->
-         <section class="section" id="contact">
-            <div class="top-header">
-                <h1>Contact Me</h1>
-                <span>I’m always open to new opportunities.drop me a message!</span>
-            </div>
-            <div class="row">
-                <div class="col">
-                      <div class="contact-info">
-                        <h2>
-                            Find Me</i>
-                        </h2>
-                        <p><i class="uil uil-envelope"></i>Email: vihangatd99@gmail.com</p>
-                        <p><i class="uil uil-phone"></i>Tel: +94 714 679 079</p>
-                      </div>
-                </div>
-                <div class="col">
-                    <div class="form-control">
-                        <div class="form-inputs">
-                            <input type="text" class="input-field" placeholder="Name">
-                            <input type="text" class="input-field" placeholder="Email">
-                        </div>
-                        <div class="text-area">
-                            <textarea placeholder="Message"></textarea>
-                        </div>
-                        <div class="form-button">
-                            <button class="btn">Send <i class="uil uil-message"></i></button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-         </section>
-
-        <!--Footer  -->
-        <footer>
-            <div class="top-footer">
-                <p>Vihanga Tharuka</p>
-            </div>
-            <div class="middle-footer">
-                <ul class="footer-menu">
-                    <li class="footer-menu-list">
-                        <a href="#home">Home</a>
-                    </li>
-                    <li class="footer-menu-list">
-                        <a href="#about">About</a>
-                    </li>
-                    <li class="footer-menu-list">
-                        <a href="#projects">Projects</a>
-                    </li>
-                    <li class="footer-menu-list">
-                        <a href="#contact">Contact</a>
-                    </li>
-                </ul>
-            </div>
-            <div class="footer-social-icons">
-              <div class="icon"><a href=""><i class="uil uil-instagram"></i></a></div>
-              <div class="icon"><a href="https://www.linkedin.com/in/vihanga-tharuka/"><i class="uil uil-linkedin-alt"></i></a></div>
-              <div class="icon"><a href=""><i class="uil uil-twitter-alt"></i></a></div>
-              <div class="icon"><a href="https://github.com/VihangaTD"><i class="uil uil-github-alt"></i></a></div>
-            </div>
-            <div class="bottom-footer">
-                <p>Copyright &copy; <a href="#home" style="text-decoration: none;">Vihanga Tharuka</a> - All rights reserved</p>
-            </div>
-        </footer>
-      </main>
-
-      <!-- Main js -->
-      <script src="script.js"></script>
-
-      <!-- Typing js link -->
-      <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-
-      <!-- Scroll revel -->
-      <script src="https://unpkg.com/scrollreveal"></script>
-    </div>
+    <div id="root"></div>
+    <noscript>
+      <div style="max-width: 40rem; margin: 4rem auto; padding: 0 1.5rem; line-height: 1.6">
+        <h1>Vihanga Tharuka</h1>
+        <p>Associate Software Engineer | Full-Stack Developer, Sri Lanka.</p>
+        <p>This page needs JavaScript to show everything, but these links work without it:</p>
+        <p>
+          <a href="/Vihanga-Tharuka-CV.pdf">Download CV</a>,
+          <a href="mailto:vihangatd99@gmail.com">vihangatd99@gmail.com</a>,
+          <a href="https://github.com/VihangaTD">GitHub</a>,
+          <a href="https://www.linkedin.com/in/vihanga-tharuka/">LinkedIn</a>
+        </p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

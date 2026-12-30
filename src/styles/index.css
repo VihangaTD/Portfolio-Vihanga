@@ -1,0 +1,289 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Inter';
+  src: url('../assets/fonts/inter-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  src: url('../assets/fonts/space-grotesk-latin-wght-normal.woff2') format('woff2');
+  font-weight: 300 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('../assets/fonts/jetbrains-mono-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'League Gothic';
+  src: url('../assets/fonts/league-gothic-latin-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+/* Arial scaled to League Gothic's width, so the hero word keeps its measure while the font loads. */
+@font-face {
+  font-family: 'League Gothic Fallback';
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans');
+  size-adjust: 51%;
+}
+
+/* The side-by-side hero: desktops, plus phones held in landscape. */
+@custom-variant wide {
+  @media (min-width: 64rem), (min-width: 40rem) and (max-height: 31rem) and (orientation: landscape) {
+    @slot;
+  }
+}
+
+@theme {
+  --color-ink: #0b0b0e;
+  --color-panel: #131318;
+  --color-paper: #f4f3ef;
+  --color-mute: #a0a0aa;
+  --color-line: #27272f;
+  --color-crimson: #c72b3d;
+  --color-ember: #f65363;
+
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --font-poster: 'League Gothic', 'League Gothic Fallback', sans-serif;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    background: var(--color-ink);
+    color-scheme: dark;
+    scroll-padding-top: 4.4375rem;
+    scrollbar-gutter: stable;
+  }
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
+  body {
+    background: var(--color-ink);
+    color: var(--color-paper);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  button {
+    cursor: pointer;
+  }
+  ::selection {
+    background: var(--color-crimson);
+    color: var(--color-paper);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ember);
+    outline-offset: 4px;
+  }
+  /* Sections receive programmatic focus from the skip link only. */
+  main:focus {
+    outline: none;
+  }
+}
+
+@utility shell {
+  width: 100%;
+  max-width: 100rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 3.4vw, 3.5rem);
+}
+
+@utility section-y {
+  padding-block: clamp(5rem, 11vw, 10rem);
+}
+
+@utility section-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2.5rem, 6.2vw, 5.75rem);
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+}
+
+/* ---------- Hero ---------- */
+
+.poster {
+  container-type: inline-size;
+}
+.poster-line {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  font-family: var(--font-poster);
+  line-height: 0.76;
+  /* Mobile sets the word on two lines; each is sized to fill the measure. */
+  font-size: calc(100cqw / var(--poster-em));
+  /* Pull the first letter's side bearing out so its stem sits on the grid. */
+  text-indent: -0.038em;
+}
+.poster-line + .poster-line {
+  margin-top: 0.035em;
+}
+.poster-letter {
+  display: inline-block;
+  padding-top: 0.03em;
+  text-indent: 0;
+  color: transparent;
+  background: linear-gradient(180deg, #d5303f 0%, var(--color-crimson) 34%, #6d1722 72%, #2a0c12 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+@media (min-width: 64rem), (min-width: 40rem) and (max-height: 31rem) and (orientation: landscape) {
+  .poster-word {
+    display: flex;
+    font-size: calc(100cqw / var(--poster-word-em));
+  }
+  .poster-line {
+    font-size: inherit;
+  }
+  .poster-line + .poster-line {
+    margin-top: 0;
+    text-indent: 0;
+  }
+}
+
+/* On short, wide screens, squash the word so it clears the title below the name. */
+@media (min-width: 40rem) and (max-height: 50rem) and (orientation: landscape) {
+  .poster-word {
+    transform: scaleY(0.74);
+    transform-origin: top;
+  }
+}
+
+.portrait-fade {
+  mask-image: linear-gradient(180deg, #000 62%, transparent 99%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+  .rise {
+    animation: rise 0.9s var(--ease-out-expo) both;
+    animation-delay: var(--delay, 0ms);
+  }
+  .portrait-in {
+    animation: portrait-in 1.3s var(--ease-out-expo) both;
+  }
+  .draw-x {
+    animation: draw-x 1.1s 0.35s var(--ease-out-expo) both;
+  }
+}
+@keyframes rise {
+  from {
+    transform: translateY(105%);
+  }
+}
+@keyframes portrait-in {
+  from {
+    transform: translateY(5%) scale(1.03);
+  }
+}
+@keyframes draw-x {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+/* ---------- Dialogs ---------- */
+
+.sheet {
+  opacity: 0;
+  transform: translateY(1.5rem);
+  transition:
+    opacity 0.3s ease,
+    transform 0.45s var(--ease-out-expo),
+    overlay 0.45s allow-discrete,
+    display 0.45s allow-discrete;
+}
+.sheet[open] {
+  opacity: 1;
+  transform: none;
+}
+.sheet::backdrop {
+  background: rgb(5 5 7 / 0.8);
+}
+@starting-style {
+  .sheet[open] {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+}
+
+/* ---------- Diagrams ---------- */
+
+.diagram-title {
+  font-size: 20px;
+  font-weight: 600;
+}
+.diagram-detail {
+  font-size: 16px;
+}
+/* On phones the drawing shrinks to about 40%, so keep only the labels that stay readable. */
+@media (max-width: 40rem) {
+  .diagram-title {
+    font-size: 25px;
+  }
+  .diagram-detail {
+    display: none;
+  }
+  .diagram-title.has-detail {
+    transform: translateY(11px);
+  }
+}
+
+/* ---------- Cutting demo ---------- */
+
+.part {
+  transition:
+    x 0.7s var(--ease-out-expo),
+    y 0.7s var(--ease-out-expo),
+    width 0.7s var(--ease-out-expo),
+    height 0.7s var(--ease-out-expo);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after,
+  ::backdrop {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Inline list separated by slashes. The slash is generated so screen readers get a clean list. */
+.slash-list {
+  display: flex;
+  flex-wrap: wrap;
+  line-height: 1.7;
+}
+.slash-list > li:not(:last-child)::after {
+  content: '/' / '';
+  margin-inline: 0.55em;
+  opacity: 0.45;
+}
