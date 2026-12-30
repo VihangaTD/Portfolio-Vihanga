@@ -6,7 +6,7 @@ import { site } from '../data/site'
 const facts = [
   { term: 'Name', detail: site.fullName },
   { term: 'Based in', detail: site.location },
-  { term: 'Role', detail: 'Associate Software Engineer, Spil Labs' },
+  { term: 'Role', detail: 'Associate Software Engineer, SPIL Labs' },
   { term: 'Degree', detail: 'BSc Engineering (Honours), University of Moratuwa' },
 ]
 

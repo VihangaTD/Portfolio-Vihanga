@@ -23,7 +23,7 @@ export const credentials: Credential[] = [
   {
     kind: 'award',
     title: 'Best Employee of the Month',
-    issuer: 'Spil Labs',
+    issuer: 'SPIL Labs',
     date: 'August 2026',
   },
 ]

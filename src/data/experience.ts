@@ -9,7 +9,7 @@ export interface Experience {
 
 export const experience: Experience[] = [
   {
-    company: 'Spil Labs',
+    company: 'SPIL Labs',
     dates: 'Mar 2026 – Present',
     roles: [
       { title: 'Associate Software Engineer', dates: 'Aug 2026 – Present' },
