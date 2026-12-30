@@ -74,11 +74,4 @@ describe('App', () => {
     await user.click(screen.getByRole('button', { name: 'Copy email' }))
     expect(screen.getByText(/browser blocked copying/i)).toBeInTheDocument()
   })
-
-  it('improves the cutting layout when the search runs', async () => {
-    const user = userEvent.setup()
-    render(<App />)
-    await user.click(screen.getByRole('button', { name: /Search 600 orders/ }))
-    expect(screen.getByText(/Best of 600 orders/)).toBeInTheDocument()
-  })
 })

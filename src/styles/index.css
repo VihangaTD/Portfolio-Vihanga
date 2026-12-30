@@ -249,16 +249,6 @@
   }
 }
 
-/* ---------- Cutting demo ---------- */
-
-.part {
-  transition:
-    x 0.7s var(--ease-out-expo),
-    y 0.7s var(--ease-out-expo),
-    width 0.7s var(--ease-out-expo),
-    height 0.7s var(--ease-out-expo);
-}
-
 @media (prefers-reduced-motion: reduce) {
   *,
   ::before,

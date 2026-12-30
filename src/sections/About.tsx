@@ -12,19 +12,19 @@ const facts = [
 
 const strengths = [
   {
-    title: 'Industrial optimization',
-    detail: 'Cutting engines and CNC output that have to respect real machine limits.',
-  },
-  {
-    title: 'Windows desktop software',
-    detail: 'Tauri applications with Rust underneath and React on top, used on the shop floor.',
-  },
-  {
     title: 'Full-stack development',
-    detail: 'Spring Boot and Next.js applications, from database design to interface.',
+    detail: 'Spring Boot, React and Next.js applications, from database design to interface.',
   },
   {
-    title: 'Automated testing',
+    title: 'Backend and architecture',
+    detail: 'REST APIs, modular monoliths and microservices with clear boundaries between parts.',
+  },
+  {
+    title: 'Performance and problem solving',
+    detail: 'Better algorithms, memory use and parallel processing, checked against measured results.',
+  },
+  {
+    title: 'Testing and quality',
     detail: 'Unit, integration, contract and browser tests as part of building, not after it.',
   },
 ]
@@ -42,10 +42,10 @@ export function About() {
             About
           </h2>
           <p className="font-display text-[clamp(1.75rem,3.7vw,3.4rem)] leading-[1.16] font-medium tracking-[-0.025em] text-mute">
-            I’m an engineering graduate who writes software for{' '}
-            <Bright>machines that cut real material</Bright>. My days go into{' '}
-            <Bright>optimization engines, Windows applications and CNC integrations</Bright>. My own
-            projects are <Bright>full-stack platforms</Bright>, built and tested with the same care.
+            I’m a software engineer who turns{' '}
+            <Bright>complex requirements into reliable, maintainable software</Bright>. I work across{' '}
+            <Bright>backend services, databases, web and desktop applications</Bright>, and I care
+            about <Bright>sound architecture, performance and testing</Bright>.
           </p>
         </Reveal>
 

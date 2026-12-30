@@ -33,7 +33,7 @@ The end-to-end tests run against `dist/`, so build first.
 | What | Where |
 | --- | --- |
 | Name, links, email, navigation | `src/data/site.ts` |
-| Experience and the benchmark | `src/data/experience.ts` |
+| Experience | `src/data/experience.ts` |
 | Projects | `src/data/projects.ts` |
 | Skills | `src/data/skills.ts` |
 | Education and awards | `src/data/education.ts` |

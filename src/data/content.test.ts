@@ -1,7 +1,6 @@
 // @vitest-environment node
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
-import { benchmark } from './experience'
 import { projectFilters, projects } from './projects'
 import { site } from './site'
 
@@ -44,10 +43,5 @@ describe('content', () => {
     const path = `public${site.cv}`
     expect(existsSync(path)).toBe(true)
     expect(readFileSync(path).subarray(0, 5).toString()).toBe('%PDF-')
-  })
-
-  it('states a reduction that matches the benchmark numbers', () => {
-    const reduction = 1 - benchmark.afterSeconds / benchmark.beforeSeconds
-    expect(Math.round(reduction * 100)).toBe(45)
   })
 })

@@ -5,7 +5,6 @@ import { GitHubIcon, LinkedInIcon } from '../components/BrandIcons'
 import { DimensionLine } from '../components/DimensionLine'
 import { Picture } from '../components/Picture'
 import { site } from '../data/site'
-import { useElementSize } from '../hooks/useElementSize'
 
 /** Ink widths of the poster lines in em, measured from League Gothic without its side bearings. */
 const posterMetrics = {
@@ -42,7 +41,6 @@ function PosterWord() {
 
 export function Hero() {
   const section = useRef<HTMLElement>(null)
-  const [posterRef, posterSize] = useElementSize<HTMLDivElement>()
   const reduced = useReducedMotion()
   const { scrollYProgress } = useScroll({ target: section, offset: ['start start', 'end start'] })
   const posterY = useTransform(scrollYProgress, [0, 1], [0, reduced ? 0 : 90])
@@ -61,8 +59,8 @@ export function Hero() {
 
       <div className="shell absolute inset-x-0 top-18 -z-10 pt-4 wide:pt-3">
         <m.div style={{ y: posterY }}>
-          <DimensionLine length={posterSize?.width} className="mb-3 hidden wide:flex" />
-          <div className="poster" ref={posterRef}>
+          <DimensionLine className="mb-3 hidden wide:flex" />
+          <div className="poster">
             <PosterWord />
           </div>
         </m.div>

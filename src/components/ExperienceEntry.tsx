@@ -1,13 +1,11 @@
-import type { ReactNode } from 'react'
 import type { Experience } from '../data/experience'
 import { Reveal } from './Reveal'
 
 interface ExperienceEntryProps {
   entry: Experience
-  children?: ReactNode
 }
 
-export function ExperienceEntry({ entry, children }: ExperienceEntryProps) {
+export function ExperienceEntry({ entry }: ExperienceEntryProps) {
   return (
     <li className="grid gap-x-8 gap-y-8 border-t border-line py-12 last:pb-0 lg:grid-cols-12 lg:py-16">
       <div className="lg:col-span-4">
@@ -45,7 +43,6 @@ export function ExperienceEntry({ entry, children }: ExperienceEntryProps) {
           </ul>
         </Reveal>
       </div>
-      {children}
     </li>
   )
 }

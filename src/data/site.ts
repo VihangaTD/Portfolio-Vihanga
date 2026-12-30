@@ -3,7 +3,7 @@ export const site = {
   fullName: 'Vihanga Tharuka Dharmawardhana',
   roles: ['Associate Software Engineer', 'Full-Stack Developer'],
   statement:
-    'Building reliable software, intelligent optimization systems and intuitive digital experiences.',
+    'I design, build and test reliable software, from backend services and databases to web and desktop applications.',
   location: 'Sri Lanka',
   email: 'vihangatd99@gmail.com',
   github: 'https://github.com/VihangaTD',

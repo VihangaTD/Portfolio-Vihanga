@@ -7,7 +7,7 @@ export interface Experience {
   stack: string[]
 }
 
-export const experience: [spilLabs: Experience, cloudyWare: Experience] = [
+export const experience: Experience[] = [
   {
     company: 'Spil Labs',
     dates: 'Mar 2026 – Present',
@@ -74,6 +74,3 @@ export const experience: [spilLabs: Experience, cloudyWare: Experience] = [
     stack: ['Java', 'Spring Boot', 'React', 'MySQL'],
   },
 ]
-
-/** One documented benchmark job from the CV. Not a general performance claim. */
-export const benchmark = { beforeSeconds: 592, afterSeconds: 328, reduction: 'About 45%' } as const
